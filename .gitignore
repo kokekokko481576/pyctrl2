@@ -1,0 +1,18 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode: 共有するのは extensions.json のみ（絶対パスを含む個人設定はコミットしない）
+.vscode/*
+!.vscode/extensions.json
+
+# 環境
+.env
+.venv/

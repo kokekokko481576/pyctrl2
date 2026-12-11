@@ -1,0 +1,15 @@
+# 『Pythonによる制御工学入門（改訂2版）』学習環境
+# Mac (arm64/x86_64) / Ubuntu 共通:
+#   micromamba create -f environment.yml   (または conda env create -f environment.yml)
+name: pyctrl
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - control
+  - slycot        # pip ビルドは Fortran が必要で面倒なため conda-forge バイナリを使う
+  - numpy
+  - scipy
+  - sympy
+  - matplotlib
+  - ipykernel
